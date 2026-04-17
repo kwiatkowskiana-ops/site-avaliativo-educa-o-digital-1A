@@ -1,0 +1,110 @@
+/* --- CONFIGURAÇÕES GERAIS E VARIÁVEIS --- */
+:root {
+    --primary-color: #4a148c; /* Roxo Místico */
+    --secondary-color: #f3e5f5;
+    --accent-color: #ffd700;
+    --text-color: #333;
+    --bg-color: #fff;
+    --radius: 12px;
+    --spacing: 2rem;
+    --transition: all 0.4s ease-in-out;
+}
+
+/* --- MODO ALTO CONTRASTE --- */
+body.high-contrast {
+    --primary-color: #ffff00;
+    --secondary-color: #000;
+    --accent-color: #fff;
+    --text-color: #fff;
+    --bg-color: #000;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    transition: var(--transition);
+}
+
+/* --- LAYOUT RESPONSIVO (MOBILE FIRST) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem var(--spacing);
+    background: var(--primary-color);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.grid-layout {
+    display: grid;
+    gap: var(--spacing);
+    padding: var(--spacing);
+    /* Grid dinâmico que se ajusta ao tamanho da tela */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* --- COMPONENTES --- */
+.card {
+    background: var(--secondary-color);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    border: 2px solid var(--primary-color);
+}
+
+/* Carrossel Simples */
+.carousel {
+    overflow: hidden;
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+.carousel-item {
+    min-width: 100%;
+    padding: 2rem;
+    text-align: center;
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Acordeão (Expandables) */
+.accordion-item {
+    border-bottom: 1px solid var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+.accordion-header {
+    width: 100%;
+    padding: 1rem;
+    text-align: left;
+    background: none;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    color: inherit;
+}
+.accordion-content {
+    display: none;
+    padding: 1rem;
+}
+.accordion-content.active { display: block; }
+
+/* --- ANIMAÇÕES (Scroll Reveal) --- */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: var(--transition);
+}
+.scroll-reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
