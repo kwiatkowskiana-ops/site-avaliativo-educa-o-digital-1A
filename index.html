@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consciência e Respeito: Bruxaria e Diversidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header role="banner">
+        <nav class="navbar" aria-label="Menu Principal">
+            <div class="logo">Lumina</div>
+            <div class="accessibility-controls">
+                <button onclick="changeFontSize('increase')" aria-label="Aumentar fonte">A+</button>
+                <button onclick="changeFontSize('decrease')" aria-label="Diminuir fonte">A-</button>
+                <button onclick="toggleContrast()" aria-label="Alternar Alto Contraste">🌓</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero scroll-reveal">
+            <h1>Bruxaria: Conhecimento e Liberdade</h1>
+            <p>Desmistificando preconceitos e promovendo a tolerância religiosa através da educação.</p>
+        </section>
+
+        <section id="historia" class="section scroll-reveal" aria-labelledby="historia-title">
+            <h2 id="historia-title">História e Mitos</h2>
+            <div id="cards-container" class="grid-layout">
+                </div>
+        </section>
+
+        <section id="simbolos" class="section scroll-reveal">
+            <h2>Símbolos e Significados</h2>
+            <div class="carousel" role="region" aria-roledescription="carrossel">
+                <div id="carousel-track" class="carousel-track"></div>
+                <div class="carousel-nav">
+                    <button id="prevBtn" aria-label="Slide anterior">Anterior</button>
+                    <button id="nextBtn" aria-label="Próximo slide">Próximo</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section scroll-reveal">
+            <h2>Dúvidas Frequentes</h2>
+            <div id="accordion-container">
+                </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2023 Projeto Lumina - Educação para o Respeito Religioso.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
